@@ -4,17 +4,17 @@ Search UK electric cars, compare their range and estimate charging costs.
 
 [Try it without a key](https://api.eevvy.co.uk/explore)
 
-## Compare a Tesla Model Y and an MG4
+## Compare two EVs with TypeScript
 
 1. [Get a free API key](https://api.eevvy.co.uk/my-account).
 2. In your local copy of this repo, copy `.env.example` to `.env` and add your key after `EEVVY_KEY=`.
-3. Run this from the project folder with Node.js 22 or newer.
+3. Run the [TypeScript example](typescript/ev.ts) with Node.js 24 or newer.
 
 ```sh
-node --env-file=.env javascript/ev.mjs compare
+node --env-file=.env typescript/ev.ts compare
 ```
 
-You’ll get both cars’ specs in one JSON response. For a home charging estimate, replace `compare` with `charge`.
+You’ll get specs for a Tesla Model Y and an MG4 in one JSON response. For a home charging estimate, replace `compare` with `charge`.
 
 Keep your key private. The `.env` file is ignored by Git.
 
