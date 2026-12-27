@@ -3,8 +3,14 @@ import { readFileSync } from "node:fs";
 const routes = JSON.parse(readFileSync(new URL("../requests.json", import.meta.url), "utf8"));
 const name = process.argv[2] ?? "usage";
 const key = process.env.EEVVY_KEY;
-if (!key || !Object.hasOwn(routes, name)) {
-  console.error("Set EEVVY_KEY and choose a request from requests.json");
+if (name === "--help" || !Object.hasOwn(routes, name)) {
+  console.log("Example: node --env-file=.env javascript/ev.mjs compare");
+  console.log("Available requests:", Object.keys(routes).join(", "));
+  process.exit(name === "--help" ? 0 : 1);
+}
+
+if (!key) {
+  console.error("Add EEVVY_KEY to .env and run node --env-file=.env javascript/ev.mjs " + name);
   process.exit(1);
 }
 
