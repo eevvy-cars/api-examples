@@ -1,0 +1,15 @@
+{
+  "usage": "/v1/usage",
+  "models": "/v1/models?make=Tesla&model=Model%20Y&limit=1",
+  "vehicles": "/v1/vehicles?label=Tesla%20Model%20Y&market=GB&year=2025&limit=1",
+  "vehicle": "/v1/vehicles/tesla%3Amodel_y%3A2025%3Amodel_y",
+  "search": "/v1/search?market=GB&make=Tesla&min_range_miles=300&limit=2",
+  "compare": "/v1/compare?ids=tesla%3Amodel_y%3A2025%3Amodel_y%2Cmg%3Amg4%3A2024%3Amg4",
+  "charge": "/v1/charging-calculator?vehicle=tesla%3Amodel_y%3A2025%3Amodel_y&charger_kw=7.4&from=20&to=80&tariff_pence=7",
+  "costs": "/v1/running-costs?vehicle=tesla%3Amodel_y%3A2025%3Amodel_y&annual_miles=10000&tariff_pence=24",
+  "similar": "/v1/alternatives?vehicle=tesla%3Amodel_y%3A2025%3Amodel_y&market=GB&limit=2",
+  "ratings": "/v1/uk-ratings?make=Kia&model=EV4&year=2026&limit=1",
+  "charging": "/v1/uk-charging?dataset=charging-price-index&limit=1",
+  "grants": "/v1/uk-grants?limit=1",
+  "changes": "/v1/changes?limit=1"
+}
